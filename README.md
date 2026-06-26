@@ -35,7 +35,8 @@ Habza Coffee — это современное веб-приложение дл�
 
 
 🛠️ Технологический стек
-![img.png](img.png)
+<img width="796" height="328" alt="img_1" src="https://github.com/user-attachments/assets/39ab4b05-e6d4-4338-aac1-9d9296d7e7ab" />
+
 ![img_1.png](img_1.png)
 
 📁 Структура проекта
